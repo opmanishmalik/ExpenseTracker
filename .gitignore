@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# frontend build
+frontend/build/
+frontend/node_modules/
+
+# logs
+*.log
+
+# env files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# cache
+.cache/
